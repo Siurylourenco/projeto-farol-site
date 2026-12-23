@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projeto Farol | Aulas para a comunidade</title>
+  <meta name="description" content="Conheça as aulas gratuitas do Projeto Farol e faça a pré-inscrição de novos alunos.">
+  <link rel="icon" href="logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Atkinson Hyperlegible: fonte criada para facilitar a leitura de pessoas com baixa visão -->
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Barlow+Semi+Condensed:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+  <p id="aviso-demo" class="aviso-demo" hidden>Versão de demonstração: as idades e as vagas ainda serão confirmadas.</p>
+
+  <header class="topo">
+    <a class="marca" href="#inicio">Projeto Farol</a>
+    <nav aria-label="Menu principal">
+      <a href="#aulas">Aulas</a>
+      <a href="#duvidas">Dúvidas</a>
+      <a href="#contato">Contato</a>
+      <a href="#inscricao">Inscrição</a>
+    </nav>
+    <button id="botao-letra" class="botao-letra" type="button" aria-pressed="false">Aumentar letra</button>
+  </header>
+
+  <main id="conteudo">
+    <section class="abertura" id="inicio">
+      <div class="abertura-texto">
+        <h1>Aulas gratuitas para as crianças da nossa comunidade</h1>
+        <p>O Projeto Farol é uma ação da Jocum Foz. Veja as aulas e faça a pré-inscrição pelo celular.</p>
+        <a class="botao" href="#inscricao">Quero me inscrever</a>
+      </div>
+      <img class="desenho" src="logo.png" width="800" height="800" alt="Logo do Projeto Farol: um farol branco com raios laranja">
+    </section>
+
+    <section class="secao" id="sobre">
+      <h2>Sobre o projeto</h2>
+      <div id="texto-sobre" class="texto-sobre"></div>
+      <div id="fotos" class="fotos" hidden></div>
+    </section>
+
+    <section class="secao" id="aulas">
+      <h2>Conheça as aulas</h2>
+      <div id="lista-aulas"></div>
+      <div id="apresentacoes" class="apresentacoes" hidden>
+        <h3>Apresentações</h3>
+        <p id="texto-apresentacoes"></p>
+      </div>
+    </section>
+
+    <section class="secao" id="duvidas">
+      <h2>Dúvidas comuns</h2>
+      <div id="lista-duvidas"></div>
+    </section>
+
+    <section class="secao" id="contato">
+      <h2>Onde fica e contato</h2>
+      <address>
+        <p id="local"></p>
+        <p><a id="link-mapa" target="_blank" rel="noopener">Abrir no mapa</a></p>
+        <p id="linha-telefone" hidden>Telefone: <a id="link-telefone"></a></p>
+        <p id="linha-email" hidden>E-mail: <a id="link-email"></a></p>
+      </address>
+    </section>
+
+    <section class="inscricao" id="inscricao">
+      <div>
+        <h2>Pré-inscrição de novos alunos</h2>
+        <ol>
+          <li>O pai, a mãe ou o responsável preenche o formulário.</li>
+          <li>A equipe do projeto confere as vagas.</li>
+          <li>Alguém da equipe entra em contato para confirmar.</li>
+        </ol>
+        <a id="botao-formulario" class="botao" target="_blank" rel="noopener" hidden>Abrir formulário em tela cheia</a>
+        <iframe id="quadro-formulario" class="quadro-formulario" title="Formulário de pré-inscrição" loading="lazy" hidden></iframe>
+        <p id="aviso-formulario" class="aviso-formulario" hidden></p>
+        <a id="botao-whatsapp" class="link-whatsapp" target="_blank" rel="noopener" hidden>Falar com a equipe pelo WhatsApp</a>
+        <a id="link-instagram" class="link-whatsapp" target="_blank" rel="noopener" hidden>Ver o Instagram do projeto</a>
+        <p class="privacidade">Usamos os dados só para organizar as inscrições. Só a equipe do projeto tem acesso, e o responsável pode pedir para apagar quando quiser.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="logo-base" href="https://jocumfoz.com.br/"><img src="logo-jocum-foz.png" width="161" height="39" alt="Jocum Foz: ir para o site da base"></a>
+    <p>Projeto Farol, Jocum Foz. Site feito como Atividade Extensionista da Uninter.</p>
+  </footer>
+
+  <noscript><p class="aviso-demo">Ative o JavaScript do navegador para ver as aulas.</p></noscript>
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

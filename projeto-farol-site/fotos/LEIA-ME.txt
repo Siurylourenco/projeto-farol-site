@@ -1,0 +1,2 @@
+Coloque aqui as fotos autorizadas pela liderança e pelos responsáveis.
+Depois, descreva cada uma em "fotos", no config.js.

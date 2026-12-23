@@ -1,0 +1,18 @@
+<!-- Troque SEU-ENDERECO pelo endereço publicado, nas duas linhas marcadas. Mantenha o ?base=1. -->
+<iframe id="projeto-farol" title="Projeto Farol: aulas e inscrição"
+  src="https://SEU-ENDERECO.vercel.app/?base=1"
+  style="width:100%;height:3200px;border:0;display:block"></iframe>
+<!-- Se o site da base não aceitar o script abaixo, este link continua funcionando. -->
+<p><a href="https://SEU-ENDERECO.vercel.app/" target="_blank" rel="noopener">Abrir em tela cheia</a></p>
+<script>
+(function () {
+  var quadro = document.getElementById("projeto-farol");
+  window.addEventListener("message", function (evento) {
+    if (evento.source !== quadro.contentWindow || !evento.data || evento.data.origem !== "projeto-farol") return;
+    if (evento.data.altura > 0) quadro.style.height = Number(evento.data.altura) + "px";
+    if (evento.data.irPara >= 0) {
+      window.scrollTo({ top: quadro.getBoundingClientRect().top + window.scrollY + Number(evento.data.irPara) - 90, behavior: "smooth" });
+    }
+  });
+})();
+</script>
